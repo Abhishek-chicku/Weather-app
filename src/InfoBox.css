@@ -1,0 +1,95 @@
+      * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+           body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            background: linear-gradient(135deg, #2d1a6c, #a81fb2, #5d6c1a);
+            background-size: 400% 400%;
+            animation: gradientBG 15s ease infinite;
+            position: relative;
+            overflow: hidden;
+        }
+
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+
+     .InfoBox {
+    text-align: center;
+    font-family: 'Segoe UI', 'Helvetica Neue', sans-serif;
+     }
+
+
+.Card-media {
+background-size: cover;
+background-position: center;
+     }
+
+ .Weather-app {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.cardContainer {
+  width: 100%;
+  max-width: 345px;
+}
+
+
+  .Card-root {
+  border-radius: 12px !important;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.15) !important;
+  transition: transform 0.3s ease;
+}
+
+.Card-root:hover {
+  transform: translateY(-5px);
+}
+  .weather-desc {
+  font-style: italic;
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px dashed rgba(0, 0, 0, 0.1);
+}
+
+.Typography-h5 {
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+}
+
+
+.temperature, .humidity, .min, .max {
+  display: flex;
+  align-items: center;
+  margin: 8px 0;
+  padding: 8px 12px;
+  background: rgba(0, 0, 0, 0.03);
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+
+.temperature {
+  background: rgba(255, 165, 0, 0.15);
+  font-size: 1.2rem;
+}
+
+@media (max-width: 480px) {
+  .Card-root {
+    max-width: 100%;
+  }
+}
+
