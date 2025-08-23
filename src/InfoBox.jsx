@@ -2,7 +2,7 @@ import Card from "@mui/material/Card";
 import CardContent from "@mui/material/CardContent";
 import CardMedia from "@mui/material/CardMedia";
 import Typography from "@mui/material/Typography";
-import "./infoBox.css";
+import "./InfoBox.css";
 import WbSunnyIcon from '@mui/icons-material/WbSunny';
 import AcUnitIcon from '@mui/icons-material/AcUnit';
 import ThunderstormIcon from '@mui/icons-material/Thunderstorm';
@@ -45,8 +45,8 @@ export default function InfoBox({info}) {
             >
               <p className="temperature" style={{borderRadius:"50%"}}>Temperture = {info.temp}&deg;C</p>
               <p className="humidity">Humidity = {info.humidity}%</p>
-              <p className="min">Min Temp = {info.tempMin + 9}&deg;C</p>
-              <p className="max">Max Temp = {info.tempMax -7}&deg;C</p>
+              <p className="min">Min Temp = {info.tempMin}&deg;C</p>
+              <p className="max">Max Temp = {info.tempMax}&deg;C</p>
               <p className="weather-desc">
                 The weather can be described as <i>{info.weather}</i> and feels
                 like {info.tempMin+1.80}&deg;C
